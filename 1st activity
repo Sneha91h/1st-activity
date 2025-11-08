@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    int speed;
+    
+
+    printf("Enter the speed: ");
+    scanf("%d", &speed);
+
+    if (speed > 50) {
+        printf(“switch will turn off”);
+    } else {
+        printf(“switch will turn on”);
+    }
+    return 0;
+}
